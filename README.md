@@ -16,5 +16,5 @@ The application supports the following ID3 frames:
 2. Album Name
 3. Artist
 4. Year
-5. Genre
+5. Content type
 6. Composer
