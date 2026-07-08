@@ -12,11 +12,9 @@ Features:
 8. Binary file processing using standard C file I/O.
 
 The application supports the following ID3 frames:
-
-  Frame	          Description
-  TIT2	          Song Title
-  TALB	          Album Name
-  TPE1 / TPE2	    Artist
-  TYER / TDRC	    Year
-  TCON	          Genre
-  TCOM	          Composer
+1. Song Title
+2. Album Name
+3. Artist
+4. Year
+5. Genre
+6. Composer
