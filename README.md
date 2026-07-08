@@ -12,6 +12,7 @@ Features:
 8. Binary file processing using standard C file I/O.
 
 The application supports the following ID3 frames:
+
   Frame	          Description
   TIT2	          Song Title
   TALB	          Album Name
