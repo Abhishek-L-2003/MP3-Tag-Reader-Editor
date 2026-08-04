@@ -1,7 +1,5 @@
 # 🎵 MP3 Tag Reader & Editor (C)
 
-A command-line application written in **C** that reads and edits **ID3v2.3 metadata tags** of MP3 files.
-
 The application allows users to display and modify common MP3 information such as **Title, Album, Artist, Year, Genre, and Composer** without affecting the audio content.
 
 ---
@@ -159,11 +157,6 @@ COMPOSER      : English Loaded
 - Unicode (UTF-16/UTF-8) tag support
 - Interactive menu interface
 
----
-
-## 👨‍💻 Author
-
-**Abhishek L**
 
 ---
 
